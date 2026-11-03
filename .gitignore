@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/*.db
+data/uploads/
+data/bytetrack_naina.yaml
+*.pt
+!data/.gitkeep
+.ipynb_checkpoints/

@@ -1,0 +1,12 @@
+services:
+  naina:
+    build: .
+    ports: ["8501:8501"]
+    environment:
+      - NAINA_DB_URL=sqlite:////app/data/naina.db
+    volumes:
+      - naina_data:/app/data
+      - naina_models:/root/.config/Ultralytics
+volumes:
+  naina_data:
+  naina_models:
