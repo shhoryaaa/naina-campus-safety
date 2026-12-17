@@ -8,3 +8,5 @@ data/bytetrack_naina.yaml
 *.pt
 !data/.gitkeep
 .ipynb_checkpoints/
+
+*.log
