@@ -13,6 +13,7 @@ st.sidebar.markdown((config.ROOT / "assets/logo/naina_logo.svg").read_text(), un
 page = st.sidebar.radio("Navigate", list(NAV), label_visibility="collapsed")
 src = pages._sources()
 st.sidebar.caption("Privacy-first: no face recognition · no identities")
-st.markdown('<div class="hero"><h1>NAINA</h1><p>See More. Secure Better. — Intelligent Campus Safety Platform</p></div>',
-            unsafe_allow_html=True) if page.endswith("Overview") else None
+if page.endswith("Overview"):
+    st.markdown('<div class="hero"><h1>NAINA</h1><p>See More. Secure Better. — Intelligent Campus Safety Platform</p></div>',
+                unsafe_allow_html=True)
 NAV[page](src)

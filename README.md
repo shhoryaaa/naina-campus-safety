@@ -27,7 +27,6 @@ flowchart LR
 ```
 
 ## Quick start
-**Google Colab:** open `NAINA_Colab.ipynb` and run all cells.
 **Windows:** double-click `setup_windows.bat` (creates venv, installs, downloads weights/video, seeds DB, starts app).
 **Docker:** `docker compose up --build` → http://localhost:8501
 **Manual:**
@@ -51,8 +50,13 @@ Frames are sampled (`frame_skip`), detected with YOLOv8n (class 0 only), tracked
 Demo video: Intel IoT DevKit sample videos (check the repository's licence/attribution terms before redistributing): https://github.com/intel-iot-devkit/sample-videos. Synthetic events (`[SYNTHETIC]`) are generated for dashboard demonstration only and are **not** detections or performance measurements.
 
 ## Screenshots
-Generated from the real running app by `scripts/take_screenshots.py` (the Colab notebook does this):
-`assets/screenshots/overview.png`, `live.png`, `events.png`, `analytics.png`, `zones.png`, `reports.png`, `settings.png`
+
+Dashboard views using synthetic demo data (not performance results).
+
+![Analytics](assets/screenshots/analytics.png)
+
+![Security events](assets/screenshots/events.png)
+
 
 ## Limitations
 - Accuracy depends on camera angle, resolution and lighting; no accuracy benchmark is claimed.
